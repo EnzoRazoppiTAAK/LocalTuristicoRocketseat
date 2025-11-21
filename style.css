@@ -23,7 +23,7 @@ h1{
     margin-bottom: 40px;
 }
 
-img{
+section img{
     border-radius: 28px;
     width: 100%;
 }
@@ -107,6 +107,7 @@ span{
 p{
     color: #333333;
     line-height: 24px;
+    letter-spacing: 0.5px;
 }
 
 #BlueList{
@@ -123,4 +124,15 @@ p{
 
 #OrangeList{
     color: #E95E10;
+}
+
+footer > img{
+    height: 16px;
+}
+
+footer{
+    text-align: center;
+    margin-top: 65px;
+    margin-bottom: 48;
+    font-size: 16px;
 }
